@@ -1,7 +1,12 @@
 {%extends 'base.html'%}
 {%load static%}
-{%block body%}
-<h1>hello {{user}}
-</h1>
 
+{%block body%}
+
+<div class="w3-container" style="margin-top:1%; margin-left: 10%; margin-right: 10%; margin-bottom: 1%;">
+ {%for i in user%}
+<h1>hey {{i.email}}
+</h1>
+{%endfor%}
+</div>
 {%endblock%}
